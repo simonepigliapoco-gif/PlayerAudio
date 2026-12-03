@@ -33,6 +33,18 @@
     <string name="library_tab_artists">Artists</string>
     <string name="library_tab_local_tracks">Local Tracks</string>
     <string name="library_tab_downloads">Downloads</string>
+    <string name="library_tab_statistics">Statistics</string>
+    <!-- Listening statistics -->
+    <string name="statistics_listens">Listens</string>
+    <string name="statistics_minutes">Minutes</string>
+    <string name="statistics_unique_tracks">Tracks</string>
+    <string name="statistics_top_tracks">Top tracks</string>
+    <string name="statistics_top_artists">Top artists</string>
+    <string name="statistics_recent">Recently played</string>
+    <string name="statistics_empty">Nothing here yet. Your listens are saved on this device as you play music.</string>
+    <string name="statistics_plays">%1$d listens · %2$d min</string>
+    <string name="statistics_recent_entry">%1$s · %2$d min</string>
+    <string name="statistics_recent_skipped">%1$s · %2$d min · skipped</string>
     <string name="library_filter_playlists">Search playlists…</string>
     <string name="library_filter_albums">Search albums…</string>
     <string name="library_filter_artists">Search artists…</string>

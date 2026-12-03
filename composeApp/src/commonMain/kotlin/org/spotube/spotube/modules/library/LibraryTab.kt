@@ -23,6 +23,7 @@ import org.spotube.spotube.resources.iconsax.IconsaxCd
 import org.spotube.spotube.resources.iconsax.IconsaxDirectboxReceive
 import org.spotube.spotube.resources.iconsax.IconsaxMusicDashboard
 import org.spotube.spotube.resources.iconsax.IconsaxMusicLibrary
+import org.spotube.spotube.resources.iconsax.InconsaxClock
 import org.spotube.spotube.resources.iconsax.User
 import org.jetbrains.compose.resources.StringResource
 import spotube.composeapp.generated.resources.*
@@ -32,7 +33,11 @@ enum class LibraryTab(val icon: ImageVector) {
     Albums(Iconsax.IconsaxCd),
     Artists(Iconsax.User),
     LocalTracks(Iconsax.IconsaxMusicLibrary),
-    Downloads(Iconsax.IconsaxDirectboxReceive);
+    Downloads(Iconsax.IconsaxDirectboxReceive),
+    Statistics(Iconsax.InconsaxClock);
+
+    /** Tabs with a filter field in the toolbar. */
+    val searchable: Boolean get() = this != Downloads && this != Statistics
 
     val titleResource: StringResource
         get() = when (this) {
@@ -41,6 +46,7 @@ enum class LibraryTab(val icon: ImageVector) {
             Artists -> Res.string.library_tab_artists
             LocalTracks -> Res.string.library_tab_local_tracks
             Downloads -> Res.string.library_tab_downloads
+            Statistics -> Res.string.library_tab_statistics
         }
 
     val filterPlaceholder: StringResource
@@ -49,6 +55,6 @@ enum class LibraryTab(val icon: ImageVector) {
             Albums -> Res.string.library_filter_albums
             Artists -> Res.string.library_filter_artists
             LocalTracks -> Res.string.library_filter_local_tracks
-            Downloads -> Res.string.search_filter_placeholder
+            Downloads, Statistics -> Res.string.search_filter_placeholder
         }
 }

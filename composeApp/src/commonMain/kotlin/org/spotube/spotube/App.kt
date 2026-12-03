@@ -71,6 +71,7 @@ import org.spotube.spotube.resources.iconsax.IconsaxMusicLibrary
 import org.spotube.spotube.resources.iconsax.IconsaxSearch
 import org.spotube.spotube.resources.iconsax.IconsaxSetting2
 import org.spotube.spotube.resources.iconsax.IconsaxSoundTwotone
+import org.spotube.spotube.resources.iconsax.InconsaxClock
 import org.spotube.spotube.resources.iconsax.User
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlin.time.Clock
@@ -137,6 +138,12 @@ val sidebarTabs = tabs + listOf(
                 Iconsax.IconsaxDirectboxReceive,
                 Routes.Library,
                 LibraryTab.Downloads
+            ),
+            NavigationItem.Tab(
+                Res.string.library_tab_statistics,
+                Iconsax.InconsaxClock,
+                Routes.Library,
+                LibraryTab.Statistics
             )
         )
     ),

@@ -33,6 +33,18 @@
     <string name="library_tab_artists">Artisti</string>
     <string name="library_tab_local_tracks">Brani locali</string>
     <string name="library_tab_downloads">Download</string>
+    <string name="library_tab_statistics">Statistiche</string>
+    <!-- Listening statistics -->
+    <string name="statistics_listens">Ascolti</string>
+    <string name="statistics_minutes">Minuti</string>
+    <string name="statistics_unique_tracks">Brani</string>
+    <string name="statistics_top_tracks">Brani più ascoltati</string>
+    <string name="statistics_top_artists">Artisti più ascoltati</string>
+    <string name="statistics_recent">Ascoltati di recente</string>
+    <string name="statistics_empty">Ancora niente. Gli ascolti vengono salvati su questo dispositivo mentre ascolti musica.</string>
+    <string name="statistics_plays">%1$d ascolti · %2$d min</string>
+    <string name="statistics_recent_entry">%1$s · %2$d min</string>
+    <string name="statistics_recent_skipped">%1$s · %2$d min · saltato</string>
     <string name="library_filter_playlists">Cerca nelle playlist salvate…</string>
     <string name="library_filter_albums">Cerca negli album salvati…</string>
     <string name="library_filter_artists">Cerca negli artisti salvati…</string>
