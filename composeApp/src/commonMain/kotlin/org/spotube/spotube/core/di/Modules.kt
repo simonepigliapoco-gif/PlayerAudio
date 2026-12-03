@@ -36,6 +36,9 @@ import org.spotube.spotube.core.remote.RemoteControlService
 import org.spotube.spotube.core.remote.RemotePlaybackController
 import org.spotube.spotube.core.shortcuts.AppShortcuts
 import org.spotube.spotube.core.scrobble.ScrobbleManager
+import org.spotube.spotube.core.history.ListenLogStore
+import org.spotube.spotube.core.history.ListenRecorder
+import org.spotube.spotube.modules.library.statistics.LibraryStatisticsViewModel
 import org.spotube.spotube.core.playback.CollectionPlaybackHelper
 import org.spotube.spotube.core.server.AlternativeTracksRepository
 import org.spotube.spotube.core.server.CacheManager
@@ -150,6 +153,7 @@ val sharedModules = module {
     viewModelOf(::LibraryAlbumsViewModel)
     viewModelOf(::LibraryArtistsViewModel)
     viewModelOf(::LibraryLocalTracksViewModel)
+    viewModelOf(::LibraryStatisticsViewModel)
     viewModel { (folderPath: String) -> LocalFolderViewModel(folderPath, get(), get()) }
     viewModel { (playlistId: String) ->
         LocalPlaylistViewModel(
@@ -348,6 +352,10 @@ val sharedModules = module {
 
     // Scrobbling
     single { ScrobbleManager(get(), get(), get()) } withOptions { createdAtStart() }
+
+    // Local listening log (Library > Statistics)
+    single { ListenLogStore(get<org.spotube.spotube.core.paths.Paths>().getApplicationDataDirPath()) }
+    single { ListenRecorder(get(), get(), get()) } withOptions { createdAtStart() }
 
     factory { (tag: String?) ->
         if (tag != null) {
